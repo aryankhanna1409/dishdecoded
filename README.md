@@ -9,7 +9,7 @@
 
 </div>
 
-> **Stop 5 of 5 · SHIP · the Serve.** The last stop is the one people touch: a small product built on the same idea of structured, checked AI output. Previous: [nexus](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 5 of 5 · SHIP.** The last stop is the one people touch: a small product built on the same idea of structured, checked AI output. Previous: [nexus](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
 
 <div align="center">
 
@@ -135,8 +135,8 @@ Ingredients and allergens are AI estimates based on typical recipes, and recipes
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="dishdecoded is one pour in a loop: move, see, know, act, ship" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="dishdecoded is one stop in a loop: move, see, know, act, ship" /></picture>
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
